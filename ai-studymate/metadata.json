@@ -1,0 +1,8 @@
+{
+  "name": "AI StudyMate",
+  "description": "A high-fidelity academic assistant for engineering students focusing on SDG 4 (Quality Education). Features personalized diagnostic assessments, automated study calendars, live AI tutoring, customized practice quizzes, and bento-grid progress metric visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
